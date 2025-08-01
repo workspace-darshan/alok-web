@@ -1,0 +1,15 @@
+#about {
+  padding: 60px 0;
+}
+
+.about-text {
+  color: #1a1a1a;
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  font-weight: 500;
+  font-family: Baskervville;
+  line-height: normal;
+}
+
+.large-text {
+  font-weight: bold;
+}

@@ -1,0 +1,88 @@
+.bg_gray {
+  background-color: #f9f9f9 !important;
+}
+.Contact_US_Title {
+  color: #57bfe4;
+  font-family: "Baskervville";
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(1.8rem, 3vw, 5rem);
+  line-height: normal;
+  text-align: center !important;
+}
+.Contact_US_discription {
+  font-size: 30px;
+}
+.cu_blue_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+.cu_icon_text_container {
+  display: flex;
+  flex-direction: row;
+  /* align-items: center; */
+  flex: 1;
+  gap: 10px;
+  align-content: center;
+  margin-top: 8px;
+}
+.cu_information {
+  margin-top: 32px;
+}
+.cu_blue_con {
+  border-radius: 22px;
+  padding: 50px;
+  background-color: #57bfe4;
+}
+.cu_mainblock_title {
+  font-family: Garamond;
+  font-weight: 700;
+  font-size: 40px;
+  color: #fff;
+}
+.color_white,
+a.cu_a_tag {
+  margin: 0;
+  color: white !important;
+  text-decoration: none;
+}
+.cu_icon_blue {
+  margin: 0;
+}
+.cu_icon_blue-ct {
+  margin: 0.5rem;
+  margin-top: 5px !important;
+  transform: rotate(-90deg);
+}
+.contact_center {
+  text-align: center;
+  color: #57bfe4;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .cu_blue_con {
+    border-radius: 22px;
+    padding: 40px;
+    background-color: #57bfe4;
+  }
+  .Contact_US_Title {
+    font-size: 26px;
+  }
+  .Contact_US_discription {
+    font-size: 16px;
+  }
+  .cu_mainblock_title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 372px) {
+  .cu_mainblock_title{
+    font-size: 24px;
+  }
+}

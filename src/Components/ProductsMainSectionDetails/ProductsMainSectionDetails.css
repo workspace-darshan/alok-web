@@ -1,0 +1,157 @@
+.main-container-productdetails {
+  background-color: #f9f9f9;
+  min-height: 80vh;
+}
+
+.btn_LeftArrow {
+  height: 24px;
+  width: 24px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.cover_products {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 32px;
+  background-color: #f9f9f9;
+}
+
+.modal-con-productdetails {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  height: 500px;
+}
+
+.modal-con-productdetails img {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width:3em;
+  height: auto;
+}
+
+.text-con--productdetails {
+  flex: 1;
+}
+
+.ct_btn_outline_primary {
+  width: 120;
+  height: 52;
+  gap: 10px;
+  border-radius: 8px;
+  border-width: 1px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  border: 2px solid #57bfe4 !important;
+  background-color: transparent;
+  outline: 1px solid #57bfe4 !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal_cover {
+  padding: 32px;
+  position: relative;
+  /* min-width: 100vh; */
+}
+.modal_cross {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  cursor: pointer;
+}
+.modal_container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.modal_image {
+  height: 341px;
+  width: 341px;
+}
+.modal_title {
+  font-family: Baskervville;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+.modal_text,
+ul.modal_ul_list li {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: initial;
+}
+.modal_semi_title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+.flex_1 {
+  flex: 1;
+}
+/* 
+@media (max-width: 1140px) {
+  .cover_products{
+    justify-content: flex-start;
+    gap: 32px;
+  }
+
+} */
+
+@media (max-width: 768px) {
+  .cover_products {
+    justify-content: center;
+    gap: 32px;
+  }
+  .modal_image {
+    margin-top: 42px;
+    height: 333px;
+    width: 333px;
+  }
+  .flex_1 {
+    justify-self: center;
+  }
+  .btn_LeftArrow {
+    height: 24px;
+    width: 24px;
+    margin-top: 16px;
+    margin-left: 16px;
+  }
+
+  .modal_title {
+    text-align: center;
+  }
+
+  .modal_image {
+    margin-top: 42px;
+    height: 300px;
+    width: 300px;
+  }
+  .flex_1 {
+    justify-self: center;
+  }
+  .modal-con-productdetails {
+    height: 250px;
+  }
+  .modal-con-productdetails img {
+    width: 3rem;
+  }
+  .mb-center{
+    text-align: center;
+  }
+}

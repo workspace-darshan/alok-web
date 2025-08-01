@@ -1,0 +1,30 @@
+/* Hide default cursor */
+body {
+  cursor: none;
+}
+
+/* Outer Cursor */
+.custom-cursor {
+  position: fixed;
+  width: 25px;
+  height: 25px;
+  border: 2px solid #57bfe4; /* Light blue border */
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: transform 0.15s ease-out, box-shadow 0.2s ease-out; /* Smooth transition */
+}
+
+/* Inner Blue Dot */
+.cursor-dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background-color: #16b6f0; /* Blue center */
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 10000;
+  transition: transform 0.1s ease-out;
+}
